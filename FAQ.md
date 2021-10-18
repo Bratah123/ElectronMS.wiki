@@ -1,14 +1,14 @@
 # Table of Contents:
 **Catergory** | **Question**
 :--- | :---
-**General** | [Can I repost the source code elsewhere without credit?](https://github.com/SoulGirlJP/AzureV316/wiki/FAQ#q-can-i-repost-the-source-code-elsewhere-without-credit)
-| | [What's the difference between this and Azure v329?](https://github.com/SoulGirlJP/AzureV316/wiki/FAQ#q-whats-the-difference-between-this-and-azure-v329)
-| | [Why is this different from the Azure v316 I see in YouTube videos?](https://github.com/SoulGirlJP/AzureV316/wiki/FAQ#q-why-is-this-different-from-the-azure-v316-i-see-in-youtube-videos)
+**General** | [Can I re-post the source code elsewhere without credit?](https://github.com/SoulGirlJP/AzureV316/wiki/FAQ#q-can-i-repost-the-source-code-elsewhere-without-credit)
+| | [What's the difference between this and AzureMS v354.5?](https://github.com/SoulGirlJP/AzureV316/wiki/FAQ#q-whats-the-difference-between-this-and-azure-v329)
+| | [What's the difference between this and AzureV316?](https://github.com/SoulGirlJP/AzureV316/wiki/FAQ#q-why-is-this-different-from-the-azure-v316-i-see-in-youtube-videos)
 **Software Tools** | [Which Java JDK version should I use?](https://github.com/SoulGirlJP/AzureV316/wiki/FAQ#q-which-java-jdk-version-should-i-use)
 | | [Do I need to set the encoding?](https://github.com/SoulGirlJP/AzureV316/wiki/FAQ#q-do-i-need-to-set-the-encoding)
 | | [Can I use Netbeans instead of IntelliJ for IDE?](https://github.com/SoulGirlJP/AzureV316/wiki/FAQ#q-can-i-use-netbeans-instead-of-intellij-for-ide)
 | | [What's the difference between HeidiSQL and MySql Workbench? Which one should I use?](https://github.com/SoulGirlJP/AzureV316/wiki/FAQ#q-whats-the-difference-between-heidisql-and-mysql-workbench-which-one-should-i-use)
-**Set-up** | [There are two SQL scripts in AzureV316/sql/. Which one should I use?](https://github.com/SoulGirlJP/AzureV316/wiki/FAQ#q-there-are-two-sql-scripts-in-azurev316sql-which-one-should-i-use)
+**Set-up** | [Which SQL script should I use?](https://github.com/SoulGirlJP/AzureV316/wiki/FAQ#q-there-are-two-sql-scripts-in-azurev316sql-which-one-should-i-use)
 | | [Where can I download a test client (with localhost) to use for testing?](https://github.com/SoulGirlJP/AzureV316/wiki/FAQ#q-where-can-i-download-a-test-client-with-localhost-to-use-for-testing)
 **Testing** | [How do I run the test client?](https://github.com/SoulGirlJP/AzureV316/wiki/FAQ#q-how-do-i-run-the-test-client)
 | | [Are there any stock accounts provided?](https://github.com/SoulGirlJP/AzureV316/wiki/FAQ#q-are-there-any-stock-accounts-provided)
@@ -22,7 +22,7 @@
 
 # Questions:
 
-### Q: Can I repost the source code elsewhere without credit?
+### Q: Can I re-post the source code elsewhere without credit?
 **A:** No. Open source does not mean that it's in the public domain. We would appreciate if you could keep any forks as public repositories on GitHub. If you *must* VCS it elsewhere, then kindly credit the authors and maintainers.  
 #### This is a reminder that reposting without credits, and/or claiming credit for this repository is intellectual property theft. You would be **STEALING**.
 
