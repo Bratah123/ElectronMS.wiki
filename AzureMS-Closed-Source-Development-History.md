@@ -53,3 +53,6 @@ On the 17th of October 2021 3:28pm PST, **SoulGirlJP** unveiled a new AzureMS la
 Timeline: 284 -> 316 -> 329 -> 337 -> 329 -> 342 -> 343 -> 352 -> 354  
 ```
 *Note: There was a brief period of v334 development but it was short-lived, without significant surviving documentation, and is thus left out of this timeline sequence.*
+
+### Parallels with TomatoMS
+Azure v316 and v329 were based on commercially-available projects, sold by Korean developers. Whilst TomatoMS staff were using certain tools built for/by Azure/**SoulGirlJP**, there is no other evidence to suggest any relationship or plagiarism between them, since TomatoMS could well have just purchased the source code and/or tools. TomatoMS staff did, however, consult with Azure/ex-Azure staff like **Brandon** and attempt to solicit code (e.g. via interview scams) - as much as their owner would like to sweep these incidents under the rug. Granted, Tomato claims that these actions by individual members of their staff do not reflect their team.
