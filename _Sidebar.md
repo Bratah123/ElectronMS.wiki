@@ -1,12 +1,12 @@
 ![Spirit](https://media.discordapp.net/attachments/731528944402300977/774813102826979348/spirit_thumbnail.png)
 ## ElectronMS
   - [Wiki Home][home]
-  - [Setup Guide][setup]
+  - [Set-up Guide][setup]
   - [FAQ][faq]
 ### AzureMS History & Affiliations
   - [About SoulGirlJP][soul]
-  - [AzureMS Closed-Source Development History][closed]
-  - [AzureMS Open-Source Development History][open]
+  - [Closed-Source Development History][closed]
+  - [Open-Source Development History][open]
 
 [home]: https://github.com/Bratah123/ElectronMS/wiki
 [setup]: https://github.com/Bratah123/ElectronMS/wiki/Setup
