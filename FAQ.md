@@ -10,6 +10,7 @@
 | | [What's the difference between HeidiSQL and MySql Workbench? Which one should I use?](https://github.com/Bratah123/ElectronMS/wiki/FAQ#q-whats-the-difference-between-heidisql-and-mysql-workbench-which-one-should-i-use)
 **Set-up** | [Which SQL script should I use?](https://github.com/Bratah123/ElectronMS/wiki/FAQ#q-which-sql-script-should-i-use)
 | | [Where can I download a test client (with localhost) to use for testing?](https://github.com/Bratah123/ElectronMS/wiki/FAQ#q-where-can-i-download-a-test-client-with-localhost-to-use-for-testing)
+| | [Can I turn off the GUI Admin Tool?](https://github.com/Bratah123/ElectronMS/wiki/FAQ#q-can-i-turn-off-the-gui-admin-tool)
 **Testing** | [How do I run the test client?](https://github.com/Bratah123/ElectronMS/wiki/FAQ#q-how-do-i-run-the-test-client)
 | | [Are there any stock accounts provided?](https://github.com/Bratah123/ElectronMS/wiki/FAQ#q-are-there-any-stock-accounts-provided)
 | | [How do I add new accounts?](https://github.com/Bratah123/ElectronMS/wiki/FAQ#q-how-do-i-add-new-accounts)
@@ -57,6 +58,11 @@ There aren't many notable differences aside from the fact that you need to use W
 ### Q: Which SQL script should I use?
 **A:** If you're a beginner, please use the [AzureSQLWithData.sql](https://github.com/SoulGirlJP/AzureV316/blob/master/sql/AzureSQLWithData.sql) script from the AzureV316 repository.  
 More advanced users may simply use the [ElectronDB.sql](https://github.com/Bratah123/ElectronMS/blob/main/ElectronDB.sql) script from this repository to start the server with a clean slate.
+
+---
+### Q: Can I turn off the GUI Admin Tool?
+**A:** While there is a flag in `src/constants/ServerConstants` (`ENABLE_ADMIN_TOOL`), you are advised to not set it to false.  
+There are numerous hidden dependencies at the moment, and would require some re-write to enable turning it off.  
 
 ---
 ### Q: Where can I download a test client (with localhost) to use for testing?
