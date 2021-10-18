@@ -14,10 +14,9 @@
 | | [Are there any stock accounts provided?](https://github.com/SoulGirlJP/AzureV316/wiki/FAQ#q-are-there-any-stock-accounts-provided)
 | | [How do I add new accounts?](https://github.com/SoulGirlJP/AzureV316/wiki/FAQ#q-how-do-i-add-new-accounts)
 | | [Why do I get a pop-up telling me "This client can be executed only in Korean code-page", when I try to run the client?](https://github.com/SoulGirlJP/AzureV316/wiki/FAQ#q-why-do-i-get-a-pop-up-telling-me-this-client-can-be-executed-only-in-korean-code-page-when-i-try-to-run-the-client)
-**Miscellaneous** | [Are there open source projects for Azure Discord Bots as well?](https://github.com/SoulGirlJP/AzureV316/wiki/FAQ#q-are-there-open-source-projects-for-azure-discord-bots-as-well)
+**Miscellaneous** | [Are there open source projects for Azure-based Discord Bots as well?](https://github.com/SoulGirlJP/AzureV316/wiki/FAQ#q-are-there-open-source-projects-for-azure-discord-bots-as-well)
 | | [How can I allow other people to connect to the server, if I use this source?](https://github.com/SoulGirlJP/AzureV316/wiki/FAQ#q-how-can-i-allow-other-people-to-connect-to-the-server-if-i-use-this-source)
 | | [How can I add translations for players?](https://github.com/SoulGirlJP/AzureV316/wiki/FAQ#q-how-can-i-add-translations-for-players)
-| | [How can I enable multi-clienting?](https://github.com/SoulGirlJP/AzureV316/wiki/FAQ#q-how-can-i-enable-multi-clienting)
 
 
 # Questions:
@@ -27,22 +26,21 @@
 #### This is a reminder that reposting without credits, and/or claiming credit for this repository is intellectual property theft. You would be **STEALING**.
 
 ---
-### Q: What's the difference between [this](https://github.com/SoulGirlJP/AzureV316) and [Azure v329](https://discord.gg/ZbJ6wwH)?
-**A:** This is an open source project for the (continual) development of a KMS v316-based server (by the community).  
-It is based on an early version of the Azure v316 source code. Azure does **not** currently have a hosted version of this source code. This is in contrast with the v329 version, which is currently in closed source development, and has a test server hosted (see \#announcements in the [Azure v329 Discord](https://discord.gg/ZbJ6wwH)).  
-*Note: Azure v329 is being rewritten from scratch (at the time of writing), and is not ready for play. The test server is merely for internal testing.*  
+### Q: What's the difference between this and AzureMS v354.5?
+**A:** This is an open source project maintained by Team SPIRIT for a community-driven development of a KMS v316-based server.  
+The v354.5 version is an unaffiliated project, that is in closed-source development by **SoulGirlJP**.
 
 ---
-### Q: Why is this different from the Azure v316 I see in YouTube videos?
-**A:** AzureMS has had many versions in the past, including the initial v316, the subsequent v329, the v337 development phase, as well as the (current) return to v329 (rewrite). This particular project is a snapshot of an early patch of the v316 version. That is why it may offer a different feature set from what you see on YouTube videos.
+### Q: What's the difference between this and [AzureV316](https://github.com/SoulGirlJP/AzureV316)?
+**A:** The AzureV316 repository is based on an early build of AzureMS v316, which precedes many fixes and feature updates. This repository is based on a later build of AzureMS v316, and should be closer to the AzureMS v316 experience that most players remember or see on YouTube.
 
 ---
 ### Q: Which Java JDK version should I use?
-**A:** Java 8. Refer to the [README](https://github.com/SoulGirlJP/AzureV316) for more details.
+**A:** Java 8. 
 
 ---
 ### Q: Do I need to set the encoding?
-**A:** Yes! Azure v316 (officially) uses **Windows-949** (CP949) instead of Unicode (it's a long story).  
+**A:** Yes! Azure v316 uses **Windows-949** (CP949) instead of Unicode or EUC-KR.  
 *Note: CP949 does not support alphabetical sorting*
 
 ---
@@ -53,54 +51,56 @@ There some differences, but it would work for the most part.
 ---
 ### Q: What's the difference between HeidiSQL and MySql Workbench? Which one should I use?
 **A:** It is entirely up to personal preference.  
-There aren't many notable differences aside from the fact that you need to use WAMP/XAMP if you're going for the MySQL route, since MySQL Workbench doesn't host the DB, unlike HeidiSQL. The usage of either is split in the staff as well: for instance, [Dipi](https://github.com/Lior-Dahapour) preferring Heidi and [KOOKIIE](https://github.com/KOOKIIEStudios)/[Brandon](https://github.com/Bratah123)/[Desc](https://github.com/Descended) preferring MySQL.
+There aren't many notable differences aside from the fact that you need to use WAMP/XAMP if you're going for the MySQL route, since MySQL Workbench doesn't host the DB, unlike HeidiSQL. The usage of either is split for the AzureMS staff of the time as well: for instance, [Dipi](https://github.com/Lior-Dahapour) preferring Heidi and [KOOKIIE](https://github.com/KOOKIIEStudios)/[Brandon](https://github.com/Bratah123)/[Desc](https://github.com/Descended) preferring MySQL.
 
 ---
-### Q: There are two SQL scripts in `AzureV316/sql/`. Which one should I use?
-**A:** Unless you're absolutely sure you know what you are doing, please use `AzureSQLWithData.sql`!
+### Q: Which SQL script should I use?
+**A:** If you're a beginner, please use the [AzureSQLWithData.sql](https://github.com/SoulGirlJP/AzureV316/blob/master/sql/AzureSQLWithData.sql) script from the AzureV316 repository.  
+More advanced users may simply use the [ElectronDB.sql](https://github.com/Bratah123/ElectronMS/blob/main/ElectronDB.sql) script from this repository to start the server with a clean slate.
 
 ---
 ### Q: Where can I download a test client (with localhost) to use for testing?
-**A:** Right [here](https://drive.google.com/file/d/1ThHrFUrFfJnTdxKwE_2IRY866ijzt8gy/view?usp=sharing)!
+**A:** **SoulGirlJP**'s [AzureV316 client](https://drive.google.com/file/d/1ThHrFUrFfJnTdxKwE_2IRY866ijzt8gy/view?usp=sharing) will work for this.  
+More advanced users may choose to use their own clean KMS v316 client, alongside [ElectronClient](https://github.com/Bratah123/ElectronClient). 
+See the [announcement in the ElectronMS Discord](https://discord.com/channels/793738824547041296/793738943207833640/890471314542952458) for more details.
   
 ---
 ### Q: How do I run the test client?
-**A:** Run **TAIGA_redirector** and it should launch the client for you!
+**A:** If you're using **SoulGirlJP**'s AzureV316 client, run **TAIGA_redirector** and it should launch the client for you!
   
 ---
 ### Q: Are there any stock accounts provided?
-**A:** If you ran `AzureSQLWithData.sql` (as instructed earlier), there should be a stock account provided:  
-![](https://i.imgur.com/tvpbNyX.png)
+**A:** If you set up the database using `AzureSQLWithData.sql` (as instructed earlier), there should be a stock account provided:  
+![](https://i.imgur.com/tvpbNyX.png)  
+Otherwise, no, you would have to set up your own admin accounts.
 
 ---
 ### Q: How do I add new accounts?
-**A:** There are 2 main ways: 1) via SQL 2) Turn on auto-register  
-  - Note: SQL route is only for those who know what they're doing - as such, instructions are not provided.  
-  - To turn on auto-register, go to the constants file: `AzureMS/src/constants/ServerConstants.java`, then set `AUTO_REGISTER = true;` on line 149 (as of time of writing)
+**A:** There are 2 main ways: 1) via SQL 2) Turn on auto-register (should already be on by default)  
+  - Note: SQL route is only for those who know what they're doing - as such, detailed instructions have been omitted.  
+  - To turn on auto-register, go to the constants file: `src/constants/ServerConstants.java`, then set `AUTO_REGISTER = true;`
   
 ---
 ### Q: Why do I get a pop-up telling me "This client can be executed only in Korean code-page", when I try to run the client?
-**A:** KMS clients require the locale to be in Korean. See [here](https://discord.com/channels/608382980183949439/608384884041580589/753463411211239585) for instructions.
+**A:** Due to encoding issues, KMS clients require the system locale to be in Korean. See [here](https://docs.google.com/document/d/1dhwUnTOISAigCTkdrVaUUjHN-Q-rnec1wdjrJUQRn_U/edit?usp=sharing) for instructions. Do not worry, as your system and input languages will remain unchanged.
 
 ---
-### Q: Are there open source projects for Azure Discord Bots as well?
+### Q: Are there open source projects for Azure-based Discord Bots as well?
 **A:** As a matter of fact, yes!  
-[Brandon](https://github.com/Bratah123) has made public the (JavaScript) [initial AzureMS bot](https://github.com/Bratah123/MapleDiscBot), and [KOOKIIE ](https://github.com/KOOKIIEStudios) has made a (Python) [API library](https://github.com/TEAM-SPIRIT-Productions/Lazuli) for querying AzureV316-based databases.  
-Recently, [Brandon](https://github.com/Bratah123) has also made a plug-and-play (Python) bot called [Lapis](https://github.com/TEAM-SPIRIT-Productions/Lapis). You can check it out for a Discord bot that is very easy to setup and use.
+[KOOKIIE](https://github.com/KOOKIIEStudios) has made a (Python) API library, [Lazuli](https://github.com/TEAM-SPIRIT-Productions/Lazuli), for querying AzureV316-based databases.  
+[Brandon](https://github.com/Bratah123) has made a plug-and-play (Python) bot, [Lapis](https://github.com/TEAM-SPIRIT-Productions/Lapis), that is based on Lazuli. You can check it out for a Discord bot that is very easy to set-up and use.
 
 ---
 ### Q: How can I allow other people to connect to the server, if I use this source?
-**A:** If you're asking this question, you probably would need to pay someone who knows how to do it, to do it for you (Alternately, [Brandon](https://github.com/Bratah123)/[Bratah](https://www.bratah.org/) can help you set up a client that lets others connect to you at a price). This open source project is mainly focused on server development; custom launcher and re-directors are beyond the scope of this project.
+**A:** This open source project is mainly focused on server development; custom launcher and re-directors are beyond the scope of this project. 
+That said though, [ElectronClient](https://github.com/Bratah123/ElectronClient) is nonetheless available as an option. 
+See the [announcement in the ElectronMS Discord](https://discord.com/channels/793738824547041296/793738943207833640/890471314542952458) for more details.
 
 ---
 ### Q: How can I add translations for players?
 **A:** This open source project is mainly focused on server development. NPC dialogue (and most other server-sided text) should already be in English. English locale for the client side would probably require WZ and/or client edits, and are beyond the scope of this project.
 
 ---
-### Q: How can I enable multi-clienting?
-**A:** This open source project is mainly focused on server development. Client-related issues are beyond the scope of this project.  
-
----
 ## AOB:
-Kindly forward any unanswered queries to the [issues](https://github.com/SoulGirlJP/AzureV316/issues) page.  
-If you'd like to chat with the developers, you may find us in the [AzureMS Discord](https://discord.gg/ZbJ6wwH)
+Kindly forward any unanswered queries to the [issues](https://github.com/Bratah123/ElectronMS/issues) page.  
+If you'd like to chat with the developers, you may find us in the [ElectronMS Discord](https://discord.gg/FJ5aed3Rde)
