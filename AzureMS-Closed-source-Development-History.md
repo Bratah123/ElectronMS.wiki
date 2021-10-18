@@ -1,5 +1,5 @@
 ## About
-This is an on-going project to document AzureMS history.  
+This is an on-going project to document AzureMS history, primarily maintained by [KOOKIIE](https://github.com/KOOKIIEStudios).  
 
 #### Disclaimer:
 *Every reasonable effort has been taken to verify the contents of this wiki page, and all statements are known to be true as of the time of writing. As such, we will not be liable for any special, direct, indirect, or consequential damages or any damages whatsoever resulting from loss of use, data or profits, whether in an action if contract, negligence or other tortious action, arising out of or in connection with the use of the contents of this wiki page.*  
