@@ -104,3 +104,7 @@ See the [announcement in the ElectronMS Discord](https://discord.com/channels/79
 ## AOB:
 Kindly forward any unanswered queries to the [issues](https://github.com/Bratah123/ElectronMS/issues) page.  
 If you'd like to chat with the developers, you may find us in the [ElectronMS Discord](https://discord.gg/FJ5aed3Rde)
+
+#### Parallels with AzureV316 Wiki:
+*Both wikis were written by the same person: KOOKIIE*  
+*That's why they're similar.*
