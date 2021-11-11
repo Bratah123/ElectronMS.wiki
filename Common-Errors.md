@@ -49,3 +49,24 @@ This is the result of the program not being able to find the properties file usi
 
 ---
 
+### Issue: (Maven) Command execution failed
+
+Example:  
+```
+[ERROR] Command execution failed.
+org.apache.commons.exec.ExecuteException: Process exited with an error: 1 (Exit value: 1)
+    at org.apache.commons.exec.DefaultExecutor.executeInternal (DefaultExecutor.java:404)
+    at org.apache.commons.exec.DefaultExecutor.execute (DefaultExecutor.java:166)
+    at org.codehaus.mojo.exec.ExecMojo.executeCommandLine (ExecMojo.java:982)
+    at org.codehaus.mojo.exec.ExecMojo.executeCommandLine (ExecMojo.java:929)
+    at org.codehaus.mojo.exec.ExecMojo.execute (ExecMojo.java:457)
+    at org.apache.maven.plugin.DefaultBuildPluginManager.executeMojo
+```  
+Note that Maven delegation on first run is only so that you can let Maven grab all the dependencies automatically for you.  
+In practice, due to namespace issues, Maven might not be able to build/run the project properly (for some users) - an issue inherited from AzureMS.  
+
+#### Solution:  
+  * Turn *off* Maven delegation
+    1. Go to `File` -> `Settings...`
+    2. Search for `runner`
+    3. **Deselect** `Delegate IDE build/run actions to Maven`
