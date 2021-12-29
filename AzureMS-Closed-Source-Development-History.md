@@ -48,9 +48,19 @@ On the 30th of September, **SoulGirlJP** announced an upgrade to v354.5, rather 
 
 On the 17th of October 2021 3:28pm PST, **SoulGirlJP** unveiled a new AzureMS launcher alongside various critical bug fixes that were teased a day earlier. Notably, it was announced (rather paradoxically in the same set of patch notes) that "(players) won't be able to open the game without opening it with the launcher", and that players "will now need to open the game with the new launcher else (they) won't be able to login". The new launcher was unfortunately DOA - likely a result of incorrect IP address configuration - and none of the players could get into game. This was resolved the next day at 6:46am PST, on the 18th of October 2021.  
 
+For posterity, a [VOD was taken to demonstrate the state of the game on the 19th of October 2021](https://youtu.be/bXIFvU-la_8). Note that at this point, many server sided tasks were synchronous, resulting in long queues that made for a noticeably lag-like experience for players.  
+
+Subsequently, **SoulGirlJP** continued adding packet headers (opcodes) for various classes on v354. This went on until the 16th of December 2021, following a massive deletion MapleStory private servers' Discords, of which AzureMS was also affected. It is speculated that the top 50 on GTOP100 was affected, considering that the Discord servers for most of the top ranking servers listed on GTOP100 had vanished, with the owners saying that they received the same notification from Discord regarding deletion due to ToS violations with regard to illegal activity. **SoulGirlJP** mentioned in the fallout that they ["\(did not\) want any of it anymore \[sic\]"](https://media.discordapp.net/attachments/848969543166722128/920835693960364152/91445274f5968966e2a005126bfb14f9.png). **SoulGirlJP** was noted to have changed Discord accounts from `SoulGirlJP#7859` to `SoulGirlJP#3857`, and [announced that they would release the v354 source](https://media.discordapp.net/attachments/848969543166722128/920835386559836170/unknown.png). Later on the 28th of December 2021, **SoulGirlJP** made clear that [they had changed their mind](https://media.discordapp.net/attachments/729217437966270464/925122527389450240/image0.jpg) with respect to the release of the v354 source.  
+
+# Death of AzureMS
+The 16th December saga would mark the end of AzureMS closed-source development, with the development staff shifting focus to work on Nora World, a 2D side-scrolling MMORPG inspired by MapleStory and Wonder King. **SoulGirlJP** expressed the desire to code the game from scratch in C++, as well as write their own game engine(s) for it. The development team has also revealed that Unity is being used in development (although it's not clear how exactly the C++ and original game engine part ties into this). Also worthy of note is the inclusion of NFTs as part of the game.  
+
+By the closure on the 16th of December, the server was still in a pre-MVP stage, with most of the classes not implemented yet, and no monster drops nor shops in-game. Testers/players would still have to use beginner equipment to kill monsters, and would have train without access to potions.  
+
+### Timeline of Version Changes
 
 ```
-Timeline: 284 -> 316 -> 329 -> 337 -> 329 -> 342 -> 343 -> 352 -> 354  
+284 -> 316 -> 329 -> 337 -> 329 -> 342 -> 343 -> 352 -> 354 (Final Version)  
 ```
 *Note: There was a brief period of v334 development but it was short-lived, without significant surviving documentation, and is thus left out of this timeline sequence.*
 
