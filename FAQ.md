@@ -106,11 +106,13 @@ See the [announcement in the ElectronMS Discord](https://discord.com/channels/79
 ### Q: How can I add translations for players?
 **A:** This open source project is mainly focused on server development. NPC dialogue (and most other server-sided text) should already be in English. English locale for the client side would probably require WZ and/or client edits, and are beyond the scope of this project.
 
+There was supposed to be a [fork](https://github.com/ARealDuck/ElectronMS-Ducks-Azure-Resto-Project) focused on translating everything to English. However, the owner of that fork seems to have gotten busy with other projects instead and it hasn't been updated in a long time.
+
 ---
 ## AOB:
 Kindly forward any unanswered queries to the [issues](https://github.com/Bratah123/ElectronMS/issues) page.  
 If you'd like to chat with the developers, you may find us in the [ElectronMS Discord](https://discord.gg/FJ5aed3Rde)
 
 #### Parallels with AzureV316 Wiki:
-*Both wikis were written by the same person: KOOKIIE*  
+*Both wikis were written by the same person: [KOOKIIE](https://github.com/KOOKIIEStudios)*  
 *That's why they're similar.*
