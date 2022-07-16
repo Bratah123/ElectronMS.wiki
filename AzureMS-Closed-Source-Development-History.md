@@ -16,7 +16,7 @@ AzureMS is a KMS-based private server that had managed to reach some success dur
 Despite the intention of making a [WonderKing](https://en.wikipedia.org/wiki/WonderKing_Online)-MapleStory hybrid, this goal was never actually achieved (at the time of writing).  
 
 ### v284 Era
-**[SoulGirlJP](https://github.com/SoulGirlJP)** (Discord ID: `SoulGirlJP#7859`; now known as **SoulyHS**), the then owner of AzureMS, initially purchased the source code for a KMS v284 private server (ArielMS) from a server owner-developer **Suho**. Notably, **Suho** helped advertise AzureMS in the ArielMS Discord server, thereby helping to seed AzureMS with some initial players.  
+**[SoulGirlJP](https://github.com/SoulGirlJP)** (Discord username then: `SoulGirlJP#7859`; Discord username now: `SoulsJP#3857`), the then owner of AzureMS, initially purchased the source code for a KMS v284 private server (ArielMS) from a server owner-developer **Suho**. Notably, **Suho** helped advertise AzureMS in the ArielMS Discord server, thereby helping to seed AzureMS with some initial players.  
 
 ### v316 Era
 **SoulGirlJP** later went on to purchase a KMS v316 server emulator source code from their Korean contacts (at a significant mark-up) as part of a new source deal. During the v316 phase, there were numerous notable developers that either worked with or mentored **SoulGirlJP**, including (but not limited to) **[Asura](https://github.com/asurarevenge)** (mentor), **[Wolly](https://github.com/itzwolly)** (developer/mentor), **[Brandon](https://github.com/Bratah123)** (developer), **[Dipi](https://github.com/Lior-Dahapour)** (developer), as well as **[Desc](https://github.com/Descended)** (WZ editor/developer).  
