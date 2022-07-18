@@ -58,7 +58,7 @@ The 16th December saga would mark the temporary ceasure of AzureMS closed-source
 By the closure on the 16th of December, the server was still in a pre-MVP stage, with most of the classes not implemented yet, and no monster drops nor shops in-game. Testers/players would still have to use beginner equipment to kill monsters, and would have train without access to potions.  
 
 ## Revival of AzureMS
-Following the shift in focus to Nora World, **SoulGirlJP** started working on AzureMS again after experiencing burnout from Nora World development. This was a notable departure from their previous stance of not wanting "any of it anymore" (see above). For the comeback, **SoulGirlJP** elected to upgrade versions to v360 for the Explorer revamp, and created a new AzureMS Discord under the Discord username `JenaWK#2682`.
+Following the shift in focus to Nora World, **SoulGirlJP** started working on AzureMS again after experiencing burnout from Nora World development. This was a notable departure from their previous stance of not wanting "any of it anymore" (see above). For the comeback, **SoulGirlJP** elected to upgrade versions to v360 for the Explorer revamp, and created a [new AzureMS Discord server](https://discord.com/invite/SS3k4za2gp) under the Discord username `JenaWK#2682`.
 
 ### v360 Era
 On the 6th of March 2022, **SoulGirlJP** put out an [announcement](https://imgur.com/8RpDapL) in the new AzureMS Discord to provide updates on the current state of the server. In the announcement, **SoulGirlJP** repeated claims about the server being in development from scratch for about 2 years, as well as introduced the plans for the development efforts. Notably, **SoulGirlJP** mentions that the team will be working on one class at a time, starting from Hero (and all other classes will be disabled until Hero is coded to "perfection" with "no issue's \[sic\] at all"). Considering that the next class to be dealt with following Hero would be Paladin, it is assumed that **SoulGirlJP** is going in order of Job ID.  
@@ -69,7 +69,7 @@ On the 24th of March 2022, [potions were finally obtainable in-game](https://img
 
 On the 11th of July 2022, **SoulGirlJP** [clarified](https://imgur.com/pFaCh70) that only Explorers will be available on release, and that they were "almost done working on the explorer classes". This is allegedly such that **SoulGirlJP** can "concentrate on doing gameplay \[sic\] and working on the essentials".  
 
-On the 19th of July 2022, **SoulGirlJP** [announced](https://imgur.com/vKzr3LG) the porting of AzureMS v316's additional damage system (now called "bonus damage") and buffed channel system, alongside other bug fixes.  
+On the 19th of July 2022, **SoulGirlJP** [announced](https://imgur.com/vKzr3LG) the porting of AzureMS v316's additional damage system (now called "bonus damage") and buffed channel system, alongside other bug fixes. By this point, the server had a [GTOP listing](https://imgur.com/dnGXSkW), and had amassed 187 members in its Discord server.  
 
 ### Timeline of Version Changes
 
