@@ -52,15 +52,29 @@ For posterity, a [VOD was taken to demonstrate the state of the game on the 19th
 
 Subsequently, **SoulGirlJP** continued adding packet headers (opcodes) for various classes on v354. This went on until the 16th of December 2021, following a massive deletion MapleStory private servers' Discords, of which AzureMS was also affected. It is speculated that the top 50 on GTOP100 was affected, considering that the Discord servers for most of the top ranking servers listed on GTOP100 had vanished, with the owners saying that they received the same notification from Discord regarding deletion due to ToS violations with regard to illegal activity. **SoulGirlJP** mentioned in the fallout that they ["\(did not\) want any of it anymore \[sic\]"](https://media.discordapp.net/attachments/848969543166722128/920835693960364152/91445274f5968966e2a005126bfb14f9.png). **SoulGirlJP** was noted to have changed Discord accounts from `SoulGirlJP#7859` to `SoulGirlJP#3857`, and [announced that they would release the v354 source](https://media.discordapp.net/attachments/848969543166722128/920835386559836170/unknown.png). Later on the 28th of December 2021, **SoulGirlJP** made clear that [they had changed their mind](https://media.discordapp.net/attachments/729217437966270464/925122527389450240/image0.jpg) with respect to the release of the v354 source.  
 
-# Death of AzureMS
-The 16th December saga would mark the end of AzureMS closed-source development, with the development staff shifting focus to work on Nora World, a 2D side-scrolling MMORPG inspired by MapleStory and Wonder King. **SoulGirlJP** expressed the desire to code the game from scratch in C++, as well as write their own game engine(s) for it. The development team has also revealed that Unity is being used in development (although it's not clear how exactly the C++ and original game engine part ties into this). Also worthy of note is the inclusion of NFTs as part of the game.  
+## Temporary Death of AzureMS
+The 16th December saga would mark the temporary ceasure of AzureMS closed-source development, with the development staff shifting focus to work on Nora World, a 2D side-scrolling MMORPG inspired by MapleStory and Wonder King. **SoulGirlJP** expressed the desire to code the game from scratch in C++, as well as write their own game engine(s) for it. The development team has also revealed that Unity is being used in development (although it's not clear how exactly the C++ and original game engine part ties into this). Also worthy of note is the inclusion of NFTs as part of the game.  
 
 By the closure on the 16th of December, the server was still in a pre-MVP stage, with most of the classes not implemented yet, and no monster drops nor shops in-game. Testers/players would still have to use beginner equipment to kill monsters, and would have train without access to potions.  
+
+## Revival of AzureMS
+Following the shift in focus to Nora World, **SoulGirlJP** started working on AzureMS again after experiencing burnout from Nora World development. This was a notable departure from their previous stance of not wanting "any of it anymore" (see above). For the comeback, **SoulGirlJP** elected to upgrade versions to v360 for the Explorer revamp, and created a new AzureMS Discord under the Discord username `JenaWK#2682`.
+
+### v360 Era
+On the 6th of March 2022, **SoulGirlJP** put out an [announcement](https://imgur.com/8RpDapL) in the new AzureMS Discord to provide updates on the current state of the server. In the announcement, **SoulGirlJP** repeated claims about the server being in development from scratch for about 2 years, as well as introduced the plans for the development efforts. Notably, **SoulGirlJP** mentions that the team will be working on one class at a time, starting from Hero (and all other classes will be disabled until Hero is coded to "perfection" with "no issue's \[sic\] at all"). Considering that the next class to be dealt with following Hero would be Paladin, it is assumed that **SoulGirlJP** is going in order of Job ID.  
+
+On the 22nd of March 2022, **SoulGirlJP** [released the test client](https://imgur.com/tZUsFbk), and opened the server to testing.
+
+On the 24th of March 2022, [potions were finally obtainable in-game](https://imgur.com/0wkdk02), and [players no longer crash when entering maps that already has other players in them](https://imgur.com/tOJtKvE). The following day, [players could now pick up mesos and combo orbs](https://imgur.com/xoEGdGy). A further 5 days later, [item pick-up was now possible](https://imgur.com/IMOXCcE).  
+
+On the 11th of July 2022, **SoulGirlJP** [clarified](https://imgur.com/pFaCh70) that only Explorers will be available on release, and that they were "almost done working on the explorer classes". This is allegedly such that **SoulGirlJP** can "concentrate on doing gameplay \[sic\] and working on the essentials".  
+
+On the 19th of July 2022, **SoulGirlJP** [announced](https://imgur.com/vKzr3LG) the porting of AzureMS v316's additional damage system (now called "bonus damage") and buffed channel system, alongside other bug fixes.  
 
 ### Timeline of Version Changes
 
 ```
-284 -> 316 -> 329 -> 337 -> 329 -> 342 -> 343 -> 352 -> 354 (Final Version)  
+284 -> 316 -> 329 -> 337 -> 329 -> 342 -> 343 -> 352 -> 354 -> 360  
 ```
 *Note: There was a brief period of v334 development but it was short-lived, without significant surviving documentation, and is thus left out of this timeline sequence.*
 
