@@ -6,12 +6,13 @@ This guide is based on:
 ## Check requirements for WAMP & use MySQL in WAMP:
 1. Download the [tool](https://wampserver.aviatechno.net/files/tools/check_vcredist.exe) for checking if you have all the versions of **Microsoft Visual C++ Redistributable** installed
     - If not, go to [this page](https://wampserver.aviatechno.net/?lang=en&prerequis=afficher) to find the permalinks for them.
-2. After **WAMP** is installed and running, right-click on it in the task bar, and mouse-over **Wamp Settings**  
+2. After installing all the required *vcredist*, download and install **WAMP**, and run for the first time.
+3. After **WAMP** is installed and running, right-click on it in the task bar, and mouse-over **Wamp Settings**  
 ![image](https://user-images.githubusercontent.com/25145447/188288360-f74d6485-a0fc-4379-b866-c7dbb94c4b0f.png)  
-3. Uncheck **Allow MariaDB**
-4. Right-click on it in the task bar, and mouse-over **Tools** (optional)  
+4. Uncheck **Allow MariaDB**
+5. Right-click on it in the task bar, and mouse-over **Tools** (optional)  
 ![image](https://user-images.githubusercontent.com/25145447/188288325-229b6eb1-2e22-4ebb-8963-3e2fd14019a2.png)  
-3. Mouse-over **Delete unused versions** and select **Delete mariadb** (optional)  
+6. Mouse-over **Delete unused versions** and select **Delete mariadb** (optional)  
 ![image](https://user-images.githubusercontent.com/25145447/188288403-db9da53a-593d-45db-8eb4-d7bba504fa6b.png)
 
 
