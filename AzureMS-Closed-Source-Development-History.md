@@ -1,5 +1,6 @@
 ## About
 This is an on-going project to document AzureMS history, primarily maintained by [KOOKIIE](https://github.com/KOOKIIEStudios).  
+Note that all dates are +8 UTC unless otherwise stated.  
 
 #### Disclaimer:
 *Every reasonable effort has been taken to verify the contents of this wiki page, and all statements are known to be true as of the time of writing. As such, we will not be liable for any special, direct, indirect, or consequential damages or any damages whatsoever resulting from loss of use, data or profits, whether in an action if contract, negligence or other tortious action, arising out of or in connection with the use of the contents of this wiki page.*  
@@ -70,6 +71,14 @@ On the 24th of March 2022, [potions were finally obtainable in-game](https://img
 On the 11th of July 2022, **SoulGirlJP** [clarified](https://imgur.com/pFaCh70) that only Explorers will be available on release, and that they were "almost done working on the explorer classes". This is allegedly such that **SoulGirlJP** can "concentrate on doing gameplay \[sic\] and working on the essentials".  
 
 On the 19th of July 2022, **SoulGirlJP** [announced](https://imgur.com/vKzr3LG) the porting of AzureMS v316's additional damage system (now called "bonus damage") and buffed channel system, alongside other bug fixes. By this point, the server had a [GTOP listing](https://imgur.com/dnGXSkW), and had amassed 187 members in its Discord server.  
+
+At 10PM EST on the 31st of Dec 2022, staff member Loki streamed a preview of the game.
+
+On the 15th of January 2023, the server was made open to public for alpha testing. The launcher provided had numerous issues, such as failing to work if run as administrator, and not being able to log back into game after disconnecting due to the server not sending back the required strings (which meant that after DC-ing, players needed to wait for a server restart to log back into game). This new launcher was coded by Dipi in Rust, and would prove to be a source of continual frustration as players complained about having issues with it despite multiple attempts at fixes all the way till the 25th of January 2023.
+
+On the 19th of January 2023, Explorer Mage (Fire/Poison) was added to the game, marking the release of the second class-family in-game (following Explorer Warrior).
+
+On the 25th of January 2023, Ice/Lighting Mage and Bishops were also added. The launcher issues were finally declared fixed after multiple tries over the past 2 weeks - players are now advised to close and completely exit the browser if the game crashes, and re-open the launcher to be able to log in again.
 
 ### Timeline of Version Changes
 
