@@ -61,8 +61,8 @@ More advanced users may simply use the [ElectronDB.sql](https://github.com/Brata
 
 ---
 ### Q: Can I turn off the GUI Admin Tool?
-**A:** While there is a flag in `src/constants/ServerConstants` (`ENABLE_ADMIN_TOOL`), you are advised to not set it to false.  
-There are numerous hidden dependencies at the moment, and would require some re-write to enable turning it off.  
+**A:** There is a flag in `src/constants/ServerConstants` (`ENABLE_ADMIN_TOOL`) that can be set to false.  
+This will speed up compile and start up time, but has not been extensively tested. It's a crude circumvention by means of wrapping every reference in an if-else check.
 
 ---
 ### Q: Where can I download a test client (with localhost) to use for testing?
