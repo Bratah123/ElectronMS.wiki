@@ -57,7 +57,7 @@ There aren't many notable differences aside from the fact that you need to use W
 ---
 ### Q: Which SQL script should I use?
 **A:** If you're a beginner, please use the [AzureSQLWithData.sql](https://github.com/SoulGirlJP/AzureV316/blob/master/sql/AzureSQLWithData.sql) script from the AzureV316 repository.  
-More advanced users may simply use the [ElectronDB.sql](https://github.com/Bratah123/ElectronMS/blob/main/ElectronDB.sql) script from this repository to start the server with a clean slate. Do note that you will need to manually set the *Maple Admin* NPC (ID: `9062000`) in the spawn map (ID: `410000001`) for new characters, using the `spawn` table in the database if you choose to do so.
+More advanced users may simply use the [ElectronDB.sql](https://github.com/Bratah123/ElectronMS/blob/main/ElectronDB.sql) script from this repository to start the server with a clean slate. Do note that you will need to manually set the *Maple Admin* NPC (ID: `9062000`) in the spawn map (ID: `410000001`) for new characters, using the `spawn` table in the database if you choose to do so. Alternatively, make use of the `spawn` table insertions in [AzureSQLWithData.sql](https://github.com/SoulGirlJP/AzureV316/blob/master/sql/AzureSQLWithData.sql) script from the AzureV316 repository to grab all of Azure's default NPCs.
 
 ---
 ### Q: Can I turn off the GUI Admin Tool?
