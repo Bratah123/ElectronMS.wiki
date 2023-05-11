@@ -80,6 +80,8 @@ On the 19th of January 2023, Explorer Mage (Fire/Poison) was added to the game, 
 
 On the 25th of January 2023, Ice/Lighting Mage and Bishops were also added. The launcher issues were finally declared fixed after multiple tries over the past 2 weeks - players are now advised to close and completely exit the browser if the game crashes, and re-open the launcher to be able to log in again.
 
+In April of 2023, **SoulGirlJP** finally put the nail in the coffin, not just taking the test server down (before the game ever got fully up to speed or released), but also deleting the AzureMS Discord server entirely. **SoulGirlJP** claims to be shifting focus to Nora World entirely, with the Nora World project being the spiritual successor to AzureMS as a combination of MapleStory and WonderKing game design elements. This is a significant departure from their previous Java & JavaScript tech stack, onto a [Rust & Unity solution](https://imgur.com/3HYHrou).
+
 ### Timeline of Version Changes
 
 ```
